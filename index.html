@@ -1,0 +1,1543 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#12264A">
+  <meta name="color-scheme" content="light">
+
+  <title>Plano de 4 Semanas | Xixi e Cocô no Lugar Certo</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+      text-size-adjust: 100%;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Outfit, Arial, Helvetica, sans-serif;
+      background: #FFFFFF;
+      color: #12264A;
+      line-height: 1.5;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2 {
+      text-wrap: balance;
+    }
+
+    .container {
+      width: 92%;
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    /* HERO */
+
+    .hero {
+      text-align: center;
+      padding: 60px 0 45px;
+    }
+
+    .tag {
+      display: inline-block;
+      background: #E7EFFF;
+      color: #FDBC02;
+      font-weight: 700;
+      padding: 8px 16px;
+      border-radius: 30px;
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: 42px;
+      line-height: 1.08;
+      margin-bottom: 20px;
+    }
+
+    h1 span {
+      color: #FDBC02;
+    }
+
+    .subheadline {
+      max-width: 650px;
+      margin: 0 auto 28px;
+      font-size: 19px;
+      color: #263B63;
+    }
+
+    .hero-cta {
+      margin-top: 28px;
+    }
+
+
+    .hero-trust {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      margin: 18px auto 0;
+      color: #263B63;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .hero-trust span {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .hero-trust span::before {
+      content: "✓";
+      color: #FDBC02;
+      font-weight: 800;
+    }
+
+    .hero-video {
+      width: 375px;
+      max-width: 100%;
+      margin: 0 auto;
+      border: 1px solid #D9E1F0;
+      border-radius: 16px;
+      overflow: hidden;
+      background: #111111;
+    }
+
+    .hero-video video {
+      width: 100%;
+      height: auto;
+      display: block;
+      background: #111111;
+    }
+
+    .hero-credit {
+      margin: 0 auto 20px;
+      font-size: 16px;
+      color: #263B63;
+    }
+
+    .hero-credit strong {
+      color: #12264A;
+    }
+
+    .hero-support {
+      display: inline-block;
+      margin: -10px auto 22px;
+      padding: 8px 14px;
+      border-radius: 30px;
+      background: #E7EFFF;
+      color: #12264A;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .hero-support strong { color: #FDBC02; }
+
+    .support-callout {
+      margin: 24px auto 0;
+      padding: 22px 24px;
+      max-width: 650px;
+      border: 1px solid #D9E1F0;
+      border-left: 5px solid #FDBC02;
+      border-radius: 12px;
+      background: #E7EFFF;
+      text-align: left;
+    }
+
+    .support-callout--dark {
+      background: #12264A;
+      border-color: #12264A;
+      border-left-color: #FDBC02;
+    }
+
+    .support-callout--dark strong,
+    .support-callout--dark p {
+      color: #FFFFFF;
+    }
+
+    .support-callout strong {
+      display: block;
+      margin-bottom: 6px;
+      color: #12264A;
+      font-size: 18px;
+    }
+
+    .support-callout p {
+      color: #263B63;
+      font-size: 16px;
+      line-height: 1.55;
+    }
+
+    /* Garante contraste alto no box escuro de suporte */
+    .support-callout.support-callout--dark p,
+    .support-callout.support-callout--dark strong {
+      color: #FFFFFF !important;
+      opacity: 1;
+    }
+
+    .cta {
+      display: inline-block;
+      background: #FDBC02;
+      color: #fff;
+      text-decoration: none;
+      font-size: 19px;
+      font-weight: 700;
+      padding: 17px 30px;
+      border-radius: 10px;
+      box-shadow: 0 5px 0 #C99600;
+      transition: .2s;
+    }
+
+    @media (hover: hover) {
+      .cta:hover {
+        transform: translateY(2px);
+        box-shadow: 0 3px 0 #C99600;
+      }
+    }
+
+    .cta:active {
+      transform: translateY(3px);
+      box-shadow: 0 2px 0 #C99600;
+    }
+
+    /* PROBLEMA */
+
+    .problem {
+      background: #12264A;
+      color: #fff;
+      padding: 50px 0;
+    }
+
+    .problem h2 {
+      font-size: 30px;
+      line-height: 1.2;
+      margin-bottom: 22px;
+      text-align: center;
+    }
+
+    .problem p {
+      color: #E8EEFF;
+      font-size: 17px;
+      margin-bottom: 15px;
+    }
+
+    .problem ul {
+      margin: 20px 0 25px;
+      padding-left: 22px;
+    }
+
+    .problem li {
+      margin-bottom: 11px;
+      color: #fff;
+    }
+
+    /* SOLUÇÃO */
+
+    .section {
+      padding: 50px 0;
+    }
+
+    .section h2 {
+      text-align: center;
+      font-size: 30px;
+      line-height: 1.2;
+      margin-bottom: 18px;
+    }
+
+    .solution {
+      background: #fff;
+    }
+
+    .solution-intro {
+      text-align: center;
+      max-width: 650px;
+      margin: 0 auto 30px;
+      font-size: 17px;
+      color: #263B63;
+    }
+
+    /* 4 SEMANAS */
+
+    .weeks {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+    }
+
+    .week {
+      background: #FFFFFF;
+      border: 1px solid #D9E1F0;
+      border-radius: 12px;
+      padding: 20px;
+    }
+
+    .week strong {
+      display: block;
+      color: #FDBC02;
+      font-size: 18px;
+      margin-bottom: 7px;
+    }
+
+    .week p {
+      color: #263B63;
+      font-size: 15px;
+    }
+
+
+    /* DEPOIMENTOS */
+
+    .proof-section {
+      background: #FFFFFF;
+      padding: 60px 0 55px;
+      overflow: hidden;
+    }
+
+    .proof-section h2 {
+      text-align: center;
+      font-size: 30px;
+      line-height: 1.2;
+    }
+
+    .proof-section h2 span {
+      color: #FDBC02;
+    }
+
+    .proof-carousel-wrap {
+      position: relative;
+      margin-top: 36px;
+    }
+
+    .proof-carousel {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-padding-left: 60px;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      padding: 12px 60px 24px;
+      cursor: grab;
+      overscroll-behavior-x: contain;
+    }
+
+    .proof-carousel:active { cursor: grabbing; }
+    .proof-carousel::-webkit-scrollbar { display: none; }
+
+    .proof-card {
+      flex: 0 0 375px;
+      width: 375px;
+      background: #fff;
+      border: 1px solid #D9E1F0;
+      border-radius: 16px;
+      overflow: hidden;
+      scroll-snap-align: start;
+      transition: border-color .3s;
+    }
+
+    @media (hover: hover) {
+      .proof-card:hover {
+        border-color: #D9E1F0;
+      }
+    }
+
+    .proof-card img {
+      width: 100%;
+      height: auto;
+      display: block;
+      -webkit-user-drag: none;
+      user-select: none;
+    }
+
+    .proof-card video {
+      width: 100%;
+      height: auto;
+      display: block;
+      background: #111111;
+    }
+
+    .proof-arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-60%);
+      z-index: 3;
+      background: #fff;
+      border: 1px solid #D9E1F0;
+      color: #FDBC02;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      font-size: 18px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background .2s;
+    }
+
+    @media (hover: hover) {
+      .proof-arrow:hover { background: #E7EFFF; }
+    }
+    .proof-arrow-prev { left: 12px; }
+    .proof-arrow-next { right: 12px; }
+
+    .proof-dots {
+      display: flex;
+      justify-content: center;
+      gap: 0;
+      margin-top: 4px;
+    }
+
+    .proof-dot {
+      width: 24px;
+      height: 24px;
+      padding: 8px;
+      border-radius: 50%;
+      background: #D9E1F0;
+      background-clip: content-box;
+      cursor: pointer;
+      transition: background .2s, transform .2s;
+    }
+
+    .proof-dot.active {
+      background: #FDBC02;
+      background-clip: content-box;
+      transform: scale(1.2);
+    }
+
+    /* O QUE VAI APRENDER */
+
+    .learn {
+      background: #E7EFFF;
+    }
+
+    .learn-list {
+      max-width: 650px;
+      margin: 0 auto;
+    }
+
+    .learn-item {
+      background: #fff;
+      border-radius: 10px;
+      padding: 15px 18px;
+      margin-bottom: 10px;
+      font-size: 16px;
+    }
+
+    /* CTA FINAL */
+
+    .final {
+      text-align: center;
+      padding: 60px 0 70px;
+    }
+
+    .final h2 {
+      font-size: 31px;
+      line-height: 1.2;
+      margin-bottom: 16px;
+    }
+
+    .final p {
+      max-width: 600px;
+      margin: 0 auto 25px;
+      color: #263B63;
+      font-size: 17px;
+    }
+
+    .cta-benefits {
+      max-width: 520px;
+      margin: 22px auto 0;
+      padding: 16px 20px;
+      background: #E7EFFF;
+      border-radius: 10px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .cta-benefits ul {
+      list-style: disc;
+      text-align: left;
+      padding-left: 22px;
+      margin: 0;
+      color: #263B63;
+      font-size: 17px;
+      line-height: 1.7;
+    }
+
+    .note {
+      margin-top: 18px !important;
+      font-size: 13px !important;
+      color: #263B63 !important;
+    }
+
+    /* MOBILE */
+
+    @media (max-width: 768px) {
+
+      .container {
+        width: 100%;
+        padding: 0 20px;
+      }
+
+      .hero {
+        padding: 40px 0 32px;
+      }
+
+      .tag {
+        font-size: 12px;
+        padding: 7px 14px;
+        margin-bottom: 16px;
+        letter-spacing: .3px;
+      }
+
+      h1 {
+        font-size: 31px;
+        line-height: 1.12;
+        margin-bottom: 16px;
+      }
+
+      .subheadline {
+        font-size: 17px;
+        line-height: 1.5;
+        margin-bottom: 0;
+      }
+
+      .problem {
+        padding: 40px 0;
+      }
+
+      .problem h2,
+      .section h2,
+      .final h2,
+      .proof-section h2 {
+        font-size: 25px;
+        line-height: 1.2;
+      }
+
+      .problem h2 {
+        margin-bottom: 18px;
+      }
+
+      .problem p {
+        font-size: 16px;
+      }
+
+      .problem ul {
+        margin: 16px 0 20px;
+        padding-left: 20px;
+      }
+
+      .problem li {
+        font-size: 16px;
+        margin-bottom: 10px;
+      }
+
+      .section {
+        padding: 40px 0;
+      }
+
+      .solution-intro {
+        font-size: 16px;
+        margin-bottom: 22px;
+      }
+
+      .weeks {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+
+      .week {
+        padding: 18px;
+      }
+
+      .week p {
+        font-size: 15px;
+      }
+
+      .proof-section {
+        padding: 40px 0 32px;
+      }
+
+      .proof-carousel-wrap {
+        margin-top: 24px;
+      }
+
+      .proof-carousel {
+        gap: 14px;
+        padding: 8px 20px 16px;
+        scroll-padding-left: 20px;
+      }
+
+      .proof-card {
+        flex: 0 0 min(325px, 84vw);
+        width: min(325px, 84vw);
+      }
+
+      .proof-arrow {
+        display: none;
+      }
+
+      .learn-item {
+        font-size: 16px;
+        padding: 14px 16px;
+        line-height: 1.4;
+      }
+
+      .final {
+        padding: 44px 0 56px;
+        padding-bottom: calc(56px + env(safe-area-inset-bottom, 0px));
+      }
+
+      .final p {
+        font-size: 16px;
+      }
+
+      .cta {
+        display: block;
+        width: 100%;
+        font-size: 17px;
+        line-height: 1.25;
+        padding: 18px 20px;
+        min-height: 56px;
+      }
+    }
+
+    @media (max-width: 380px) {
+
+      h1 {
+        font-size: 28px;
+      }
+
+      .problem h2,
+      .section h2,
+      .final h2,
+      .proof-section h2 {
+        font-size: 23px;
+      }
+
+      .cta {
+        font-size: 16px;
+      }
+    }
+    /* ===== OTIMIZAÇÃO MOBILE ===== */
+    .cta { touch-action: manipulation; }
+    .cta:focus-visible,
+    .proof-arrow:focus-visible,
+    .proof-dot:focus-visible {
+      outline: 3px solid #12264A;
+      outline-offset: 3px;
+    }
+
+    .problem p,
+    .solution-intro,
+    .final p { text-wrap: pretty; }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .cta, .proof-dot, .proof-card { transition: none; }
+    }
+
+    @media (max-width: 768px) {
+
+      /* respeita a área segura em celulares com notch (paisagem) */
+      .container {
+        padding-left: max(20px, env(safe-area-inset-left));
+        padding-right: max(20px, env(safe-area-inset-right));
+      }
+
+      .hero {
+        padding-top: max(40px, calc(24px + env(safe-area-inset-top, 0px)));
+      }
+
+      .hero-cta {
+        margin-top: 24px;
+      }
+
+      .hero-trust {
+        gap: 9px 14px;
+        margin-top: 16px;
+        font-size: 13px;
+      }
+
+      .hero-video {
+        width: min(325px, 84vw);
+        margin-top: 24px;
+        border-radius: 14px;
+      }
+
+      .hero-credit {
+        font-size: 15px;
+        margin-bottom: 16px;
+      }
+
+      .hero-support {
+        margin: -8px auto 18px;
+        padding: 8px 12px;
+        font-size: 13px;
+        line-height: 1.4;
+      }
+
+      .support-callout {
+        margin-top: 20px;
+        padding: 18px;
+      }
+
+      .support-callout strong { font-size: 17px; }
+      .support-callout p { font-size: 15px; }
+
+      /* seção do problema: texto longo, leitura mais confortável */
+      .problem p {
+        font-size: 17px;
+        line-height: 1.65;
+        margin-bottom: 18px;
+        color: #E8EEFF;
+      }
+
+      .problem p:last-child { margin-bottom: 0; }
+
+      .solution-intro {
+        line-height: 1.6;
+      }
+
+      .week strong { font-size: 17px; }
+
+      .week p { line-height: 1.5; }
+
+      /* carrossel: deslize mais firme e sem travar a rolagem da página */
+      .proof-carousel {
+        scroll-padding-right: 20px;
+      }
+
+      .proof-dots { margin-top: 8px; }
+
+      .proof-dot {
+        width: 28px;
+        height: 28px;
+        padding: 10px;
+      }
+
+      .learn-item { line-height: 1.45; }
+
+      .cta {
+        min-height: 58px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+      }
+
+      .cta-benefits {
+        padding: 14px 16px;
+        margin-top: 20px;
+      }
+
+      .cta-benefits ul {
+        font-size: 16px;
+        line-height: 1.65;
+      }
+
+      .note {
+        font-size: 14px !important;
+        line-height: 1.5;
+      }
+    }
+
+    @media (max-width: 380px) {
+      .container {
+        padding-left: max(16px, env(safe-area-inset-left));
+        padding-right: max(16px, env(safe-area-inset-right));
+      }
+
+      .problem p { font-size: 16px; }
+
+      .week { padding: 16px; }
+
+      .learn-item { padding: 13px 14px; }
+    }
+
+    /* ===== AJUSTES MOBILE (2ª rodada) ===== */
+    .proof-dot {
+      border: 0;
+      appearance: none;
+      -webkit-appearance: none;
+      display: block;
+      flex: 0 0 auto;
+      touch-action: manipulation;
+    }
+
+    .proof-arrow { touch-action: manipulation; }
+
+    @media (max-width: 768px) {
+
+      /* texto da tag legível e área de toque das bolinhas com 40px */
+      .tag {
+        font-size: 13px;
+        line-height: 1.35;
+      }
+
+      .proof-dot {
+        width: 40px;
+        height: 40px;
+        padding: 16px;
+      }
+
+      /* evita que um card do carrossel "escape" no meio da rolagem */
+      .proof-card { scroll-snap-stop: always; }
+    }
+
+    @media (max-width: 380px) {
+      .tag { font-size: 12px; }
+    }
+  
+
+    /* PRICING — visual inspirado na página Meu Cão Educado */
+    .pricing-section {
+      background: #E7EFFF;
+      padding: 60px 0 70px;
+      text-align: center;
+    }
+    .pricing-container { max-width: 760px; }
+    .pricing-eyebrow {
+      color: #FDBC02;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: .16em;
+      margin-bottom: 12px;
+    }
+    .pricing-title {
+      max-width: 700px;
+      margin: 0 auto 16px;
+      font-size: 34px;
+      line-height: 1.12;
+      color: #12264A;
+    }
+    .pricing-description {
+      max-width: 650px;
+      margin: 0 auto 24px;
+      color: #263B63;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+    .pricing-card {
+      width: min(100%, 414px);
+      margin: 0 auto;
+      padding: 28px 25px 32px;
+      background: #FFFFFF;
+      border: 1px solid #FDBC02;
+      border-radius: 12px;
+      box-shadow: 0 14px 32px rgba(18, 38, 74, .08);
+      text-align: center;
+    }
+    .pricing-card-eyebrow {
+      color: #FDBC02;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: .13em;
+      margin-bottom: 8px;
+    }
+    .pricing-badge {
+      display: inline-block;
+      background: #E5252A;
+      color: #FFFFFF;
+      font-weight: 800;
+      font-size: 14px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      padding: 8px 18px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+      box-shadow: 0 6px 16px rgba(229, 37, 42, .3);
+      animation: pulseOffer 1.8s ease-in-out infinite;
+    }
+    .pricing-old {
+      color: #6b7280;
+      font-size: 22px;
+      font-weight: 700;
+      text-decoration: line-through;
+      text-decoration-thickness: 2px;
+      text-decoration-color: #E5252A;
+      margin-top: 8px;
+    }
+    @keyframes pulseOffer { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.06); } }
+    @media (prefers-reduced-motion: reduce) { .pricing-badge { animation: none; } }
+    .pricing-price {
+      color: #12264A;
+      font-size: 48px;
+      font-weight: 800;
+      line-height: 1.1;
+      margin: 4px 0;
+    }
+    .pricing-euro {
+      color: #FDBC02;
+      font-size: 15px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    .pricing-payment {
+      color: #263B63;
+      font-size: 14px;
+      margin-bottom: 16px;
+    }
+    .pricing-benefits {
+      list-style: none;
+      margin: 18px 0 26px;
+      padding: 0;
+      text-align: left;
+      color: #263B63;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+    .pricing-benefits li { margin: 0 0 9px; }
+    .pricing-benefits li::before {
+      content: "✓";
+      color: #FDBC02;
+      font-weight: 800;
+      margin-right: 9px;
+    }
+    .pricing-button {
+      display: flex;
+      width: 100%;
+      min-height: 52px;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 18px;
+      font-size: 13px;
+      border-radius: 7px;
+      box-shadow: 0 5px 14px rgba(18, 38, 74, .18);
+    }
+    .pricing-secure {
+      color: #263B63;
+      font-size: 10px;
+      margin: 10px 0 0;
+    }
+    .pricing-note {
+      max-width: 600px;
+      margin: 18px auto 0 !important;
+    }
+    @media (max-width: 768px) {
+      .pricing-section { padding: 44px 0 56px; }
+      .pricing-title { font-size: 27px; }
+      .pricing-description { font-size: 15px; }
+      .pricing-card { padding: 25px 20px 28px; }
+      .pricing-price { font-size: 45px; }
+      .pricing-benefits { font-size: 13px; }
+    }
+
+
+    /* ===== REVISÃO GERAL DE LEITURA E HIERARQUIA VISUAL ===== */
+    :root {
+      --navy: #12264A;
+      --navy-text: #12264A;
+      --body-text: #263B63;
+      --muted-text: #435575;
+      --orange: #FDBC02;
+      --orange-dark: #FDBC02;
+      --pale-blue: #E7EFFF;
+      --line: #D5DEEF;
+      --white: #FFFFFF;
+    }
+
+    body {
+      color: var(--navy);
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    .container { max-width: 780px; }
+
+    h1, h2, h3 {
+      color: var(--navy);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      text-wrap: balance;
+    }
+
+    h1 {
+      max-width: 760px;
+      margin-left: auto;
+      margin-right: auto;
+      font-size: clamp(34px, 5vw, 46px);
+      line-height: 1.1;
+    }
+
+    h1 span, .proof-section h2 span { color: var(--orange); }
+
+    .tag {
+      color: var(--orange);
+      background: var(--pale-blue);
+      letter-spacing: .04em;
+    }
+
+    .hero { padding-top: 56px; padding-bottom: 52px; }
+    .hero-credit { color: var(--body-text); line-height: 1.5; }
+    .subheadline {
+      color: var(--body-text);
+      font-size: 18px;
+      line-height: 1.65;
+      max-width: 660px;
+    }
+
+    .cta {
+      background: #FDBC02;
+      color: var(--white);
+      box-shadow: 0 5px 0 #C99600;
+      font-size: 17px;
+      line-height: 1.3;
+      letter-spacing: .01em;
+    }
+    .cta:focus-visible {
+      outline: 3px solid var(--navy);
+      outline-offset: 4px;
+    }
+
+    .hero-trust {
+      color: var(--body-text);
+      font-size: 14px;
+      line-height: 1.45;
+      gap: 12px 20px;
+    }
+    .hero-trust span::before { color: var(--orange); }
+
+    .problem {
+      padding: 58px 0;
+      background: var(--navy);
+    }
+    .problem h2, .problem li { color: var(--white); }
+    .problem h2 {
+      max-width: 720px;
+      margin-left: auto;
+      margin-right: auto;
+      font-size: clamp(27px, 3.5vw, 33px);
+      line-height: 1.2;
+    }
+    .problem p {
+      color: #F1F4FC;
+      font-size: 17px;
+      line-height: 1.75;
+      margin-bottom: 18px;
+    }
+
+    .section { padding: 58px 0; }
+    .section h2, .proof-section h2, .final h2 {
+      font-size: clamp(27px, 3.5vw, 33px);
+      line-height: 1.2;
+      letter-spacing: -.02em;
+    }
+    .solution-intro {
+      color: var(--body-text);
+      font-size: 17px;
+      line-height: 1.7;
+      margin-bottom: 32px;
+    }
+    .weeks { gap: 16px; }
+    .week {
+      border-color: var(--line);
+      border-radius: 14px;
+      padding: 22px;
+      box-shadow: 0 5px 18px rgba(18, 38, 74, .045);
+    }
+    .week strong {
+      color: var(--orange);
+      font-size: 18px;
+      margin-bottom: 8px;
+    }
+    .week p {
+      color: var(--body-text);
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    .support-callout {
+      background: var(--pale-blue);
+      border: 1px solid var(--line);
+      border-left: 5px solid var(--orange);
+      border-radius: 14px;
+      padding: 22px 24px;
+      box-shadow: 0 5px 18px rgba(18, 38, 74, .04);
+    }
+    .support-callout strong {
+      color: var(--navy);
+      font-size: 19px;
+      line-height: 1.35;
+    }
+    .support-callout p {
+      color: var(--body-text);
+      font-size: 16px;
+      line-height: 1.6;
+    }
+    .support-callout.support-callout--dark {
+      background: var(--navy);
+      border-color: var(--navy);
+      border-left-color: var(--orange);
+      box-shadow: 0 8px 22px rgba(18, 38, 74, .15);
+    }
+    .support-callout.support-callout--dark strong,
+    .support-callout.support-callout--dark p {
+      color: #FFFFFF !important;
+      opacity: 1;
+    }
+
+    .proof-section { padding: 62px 0 54px; }
+    .proof-section h2 { max-width: 740px; margin: 0 auto; }
+    .proof-carousel-wrap { margin-top: 30px; }
+    .proof-card {
+      border-color: var(--line);
+      border-radius: 14px;
+      box-shadow: 0 6px 20px rgba(18, 38, 74, .07);
+    }
+    .proof-arrow { color: var(--orange); border-color: var(--line); }
+
+    .learn { background: var(--pale-blue); }
+    .learn-list { max-width: 680px; }
+    .learn-item {
+      background: #FFFFFF;
+      color: var(--body-text);
+      border: 1px solid var(--line);
+      border-radius: 11px;
+      padding: 16px 19px;
+      margin-bottom: 11px;
+      font-size: 16px;
+      line-height: 1.55;
+      box-shadow: 0 3px 12px rgba(18, 38, 74, .035);
+    }
+    .learn .support-callout { margin-top: 26px; }
+
+    .pricing-section { padding: 62px 0 70px; }
+    .pricing-eyebrow {
+      color: var(--orange);
+      font-size: 13px;
+      letter-spacing: .14em;
+    }
+    .pricing-title {
+      font-size: clamp(28px, 3.8vw, 36px);
+      line-height: 1.18;
+    }
+    .pricing-description {
+      color: var(--body-text);
+      font-size: 17px;
+      line-height: 1.65;
+    }
+    .pricing-card {
+      border: 1px solid #FDBC02;
+      border-radius: 16px;
+      box-shadow: 0 14px 34px rgba(18, 38, 74, .11);
+      padding: 30px 26px 32px;
+    }
+    .pricing-card-eyebrow {
+      color: var(--orange);
+      font-size: 12px;
+    }
+    .pricing-price { font-size: 50px; }
+    .pricing-euro { color: var(--orange); }
+    .pricing-payment { color: var(--body-text); font-size: 15px; }
+    .pricing-benefits {
+      color: var(--body-text);
+      font-size: 15px;
+      line-height: 1.6;
+      margin: 20px 0 27px;
+    }
+    .pricing-benefits li { margin-bottom: 11px; }
+    .pricing-benefits li::before { color: var(--orange); }
+    .pricing-button { font-size: 16px; border-radius: 9px; }
+    .pricing-secure {
+      color: var(--muted-text);
+      font-size: 12px;
+      line-height: 1.5;
+    }
+    .pricing-note {
+      color: var(--muted-text) !important;
+      font-size: 14px !important;
+      line-height: 1.55;
+    }
+
+    @media (max-width: 768px) {
+      .hero { padding: 42px 0 38px; }
+      h1 { font-size: clamp(31px, 8vw, 36px); line-height: 1.12; }
+      .subheadline { font-size: 17px; line-height: 1.6; }
+      .problem { padding: 43px 0; }
+      .problem p { font-size: 16px; line-height: 1.7; }
+      .section { padding: 44px 0; }
+      .section h2, .proof-section h2, .final h2 {
+        font-size: 26px;
+        line-height: 1.22;
+      }
+      .solution-intro { font-size: 16px; line-height: 1.65; }
+      .week { padding: 19px; }
+      .week p { font-size: 15px; }
+      .proof-section { padding: 46px 0 38px; }
+      .learn-item { font-size: 15px; padding: 15px 16px; }
+      .support-callout { padding: 19px 18px; }
+      .support-callout strong { font-size: 18px; }
+      .support-callout p { font-size: 15px; line-height: 1.6; }
+      .pricing-section { padding: 46px 0 56px; }
+      .pricing-title { font-size: 28px; }
+      .pricing-description { font-size: 16px; line-height: 1.6; }
+      .pricing-card { padding: 26px 20px 28px; }
+      .pricing-price { font-size: 46px; }
+      .pricing-benefits { font-size: 14px; }
+      .pricing-secure { font-size: 12px; }
+    }
+
+    @media (max-width: 380px) {
+      h1 { font-size: 30px; }
+      .section h2, .proof-section h2, .final h2 { font-size: 24px; }
+      .hero-trust { font-size: 12px; gap: 9px 12px; }
+      .pricing-title { font-size: 25px; }
+      .pricing-benefits { font-size: 14px; }
+    }
+
+    /* ===== PALETA DA IDENTIDADE: azul #12264A, amarelo #FDBC02, branco, preto #111111 ===== */
+    .cta, .cta.pricing-button { color: #12264A !important; }
+    .tag, .week strong, .hero-support strong, .proof-arrow, .pricing-eyebrow,
+    .pricing-card-eyebrow, .pricing-euro, .hero-trust span::before,
+    .pricing-benefits li::before { color: #12264A !important; }
+    .tag { background: #FFF1C2 !important; }
+    h1 span, .proof-section h2 span {
+      color: #12264A !important;
+      background: linear-gradient(transparent 58%, rgba(253, 188, 2, .55) 58%);
+      padding: 0 .08em;
+      -webkit-box-decoration-break: clone; box-decoration-break: clone;
+    }
+  </style>
+  <link rel="preconnect" href="https://canilmeucaoeducado.github.io">
+  <link rel="dns-prefetch" href="https://connect.facebook.net">
+  <link rel="dns-prefetch" href="https://www.clarity.ms">
+
+<!-- Meta Pixel Code — carregado após load para não bloquear thread principal -->
+<script>
+window.addEventListener('load', function() {
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1336628157581322');
+  fbq('track', 'PageView');
+});
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1336628157581322&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+<!-- Microsoft Clarity — carregado após load para não bloquear thread principal -->
+<script>
+window.addEventListener('load', function() {
+  (function(c,l,a,r,i,t,y){
+      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+  })(window, document, "clarity", "script", "w3fnz1hr1l");
+});
+</script>
+<!-- End Microsoft Clarity -->
+</head>
+
+<body>
+
+  <!-- PRIMEIRA TELA -->
+
+  <section class="hero">
+
+    <div class="container">
+
+      <div class="tag">
+        XIXI E COCÔ NO LUGAR CERTO
+      </div>
+
+      <p class="hero-credit">
+        Criado pelo Médico Veterinário <strong>Diego Lima</strong>
+      </p>
+
+      <h1>
+        Cansado de limpar xixi e cocô
+        <span>pela casa inteira?</span>
+      </h1>
+
+      <p class="subheadline">
+        Seu cachorro não nasceu sabendo onde fazer as necessidades. Com o Plano de 4 Semanas, você segue um passo a passo simples para ensiná-lo a acertar.
+      </p>
+
+      <div class="hero-video">
+        <video controls playsinline preload="metadata" aria-label="Depoimento em vídeo">
+          <source src="https://canilmeucaoeducado.github.io/banheiro/video_depoimento_1.mp4#t=0.1" type="video/mp4">
+        </video>
+      </div>
+
+      <div class="hero-cta">
+        <p class="hero-price"><span class="old">De R$ 197</span> <strong>por R$ 47</strong></p>
+        <a
+          href="https://chk.eduzz.com/fd2wg5cg"
+          class="cta">
+          QUERO COMEÇAR AGORA!
+        </a>
+      </div>
+
+      <div class="hero-trust" aria-label="Diferenciais do programa">
+        <span>Pagamento único</span>
+        <span>Acesso imediato</span>
+        <span>7 dias de garantia</span>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- PROBLEMA -->
+
+  
+
+
+  <!-- PLANO -->
+
+  <section class="section solution">
+
+    <div class="container">
+
+      <h2>
+        O Plano de 4 Semanas, passo a passo
+      </h2>
+
+      <div class="weeks">
+
+        <div class="week">
+
+          <strong>Semana 1</strong>
+
+          <p>
+            Preparar o ambiente, construir o hábito
+            e criar oportunidades de acerto.
+          </p>
+
+        </div>
+
+
+        <div class="week">
+
+          <strong>Semana 2</strong>
+
+          <p>
+            Criar uma rotina previsível e entender os padrões dele
+            para facilitar os acertos.
+          </p>
+
+        </div>
+
+
+        <div class="week">
+
+          <strong>Semana 3</strong>
+
+          <p>
+            Fortalecer o aprendizado, reforçar o hábito certo
+            e fazer pequenos ajustes.
+          </p>
+
+        </div>
+
+
+        <div class="week">
+
+          <strong>Semana 4</strong>
+
+          <p>
+            Consolidar o aprendizado e aumentar
+            a liberdade aos poucos.
+          </p>
+
+        </div>
+
+      </div>
+
+      
+
+    </div>
+
+  </section>
+
+
+  <div class="hero-cta" style="padding:0 20px 40px;text-align:center"><a href="https://chk.eduzz.com/fd2wg5cg" class="cta">QUERO COMEÇAR AGORA!</a></div>
+
+  <!-- DEPOIMENTOS -->
+
+  <section class="proof-section">
+
+    <div class="container">
+      <h2>
+        Quem já começou
+        <span>aprovou</span>
+      </h2>
+    </div>
+
+    <div class="proof-carousel-wrap">
+
+      <div class="proof-carousel" id="proofCarousel">
+
+        <div class="proof-card">
+          <video controls playsinline preload="metadata" aria-label="Depoimento em vídeo" onmousedown="event.stopPropagation()">
+            <source src="https://canilmeucaoeducado.github.io/banheiro/brisa_xixi_coco.mp4#t=0.1" type="video/mp4">
+          </video>
+        </div>
+
+        <div class="proof-card">
+          <img src="https://canilmeucaoeducado.github.io/banheiro/depoimento%201.webp" alt="Depoimento 1" loading="lazy" decoding="async" draggable="false">
+        </div>
+
+        <div class="proof-card">
+          <img src="https://canilmeucaoeducado.github.io/banheiro/depoimento%202.webp" alt="Depoimento 2" loading="lazy" decoding="async" draggable="false">
+        </div>
+
+        <div class="proof-card">
+          <img src="https://canilmeucaoeducado.github.io/banheiro/depoimento%203.webp" alt="Depoimento 3" loading="lazy" decoding="async" draggable="false">
+        </div>
+
+
+      </div>
+
+      <button class="proof-arrow proof-arrow-prev" onclick="scrollProof(-1)" aria-label="Anterior">&#8592;</button>
+      <button class="proof-arrow proof-arrow-next" onclick="scrollProof(1)" aria-label="Próximo">&#8594;</button>
+
+      <div class="proof-dots" id="proofDots"></div>
+
+    </div>
+
+  </section>
+
+
+  <!-- O QUE VOCÊ VAI APRENDER -->
+
+  
+
+
+  <!-- PRICING -->
+  <section class="final pricing-section" id="pricing">
+    <div class="container pricing-container">
+      <div class="pricing-eyebrow">COMECE HOJE</div>
+      <h2 class="pricing-title">Ensine seu cão a fazer xixi e cocô no lugar certo.</h2>
+
+      <div class="pricing-card">
+        <div class="pricing-card-eyebrow">ACESSO AO PROGRAMA COMPLETO</div>
+        <div class="pricing-badge">🔥 Oferta Especial</div>
+        <div class="pricing-old">De R$ 197</div>
+        <div class="pricing-price">Por R$ 47</div>
+        <div class="pricing-euro">Cerca de 8 euros</div>
+        <p class="pricing-payment">Pagamento único</p>
+        <ul class="pricing-benefits">
+          <li>Plano de treinamento organizado em 4 semanas</li>
+          <li>Acesso online pelo celular, tablet ou computador</li>
+          <li>Acesso válido por 2 anos</li>
+          <li>Suporte direto com Diego Lima</li>
+          <li>7 dias de garantia</li>
+        </ul>
+        <a href="https://chk.eduzz.com/fd2wg5cg" class="cta pricing-button">QUERO COMEÇAR AGORA</a>
+        <p class="pricing-secure">Compra processada em ambiente seguro pela Eduzz.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <script>
+    // Só um vídeo toca por vez (evita áudio sobreposto no celular)
+    document.addEventListener('play', function (e) {
+      if (!(e.target instanceof HTMLVideoElement)) return;
+      document.querySelectorAll('video').forEach(function (v) {
+        if (v !== e.target && !v.paused) v.pause();
+      });
+    }, true);
+
+    document.addEventListener('DOMContentLoaded', function () {
+      var carousel = document.getElementById('proofCarousel');
+      var dotsWrap = document.getElementById('proofDots');
+      if (!carousel || !dotsWrap) return;
+
+      var cards = carousel.querySelectorAll('.proof-card');
+      var cardCount = cards.length;
+
+      cards.forEach(function (_, i) {
+        var dot = document.createElement('button');
+        dot.type = 'button';
+        dot.setAttribute('aria-label', 'Ir para o depoimento ' + (i + 1));
+        dot.className = 'proof-dot' + (i === 0 ? ' active' : '');
+        dot.addEventListener('click', function () { scrollToCard(i); });
+        dotsWrap.appendChild(dot);
+      });
+
+      function measure() {
+        return cards.length > 1
+          ? cards[1].offsetLeft - cards[0].offsetLeft
+          : cards[0].offsetWidth;
+      }
+
+      var cachedCardWidth = measure();
+      new ResizeObserver(function () {
+        cachedCardWidth = measure();
+      }).observe(cards[0]);
+
+      function updateDots() {
+        var active = Math.round(carousel.scrollLeft / cachedCardWidth);
+        dotsWrap.querySelectorAll('.proof-dot').forEach(function (d, i) {
+          d.classList.toggle('active', i === active);
+        });
+      }
+
+      function scrollToCard(i) {
+        carousel.scrollTo({ left: cachedCardWidth * i, behavior: 'smooth' });
+      }
+
+      window.scrollProof = function (dir) {
+        var current = Math.round(carousel.scrollLeft / cachedCardWidth);
+        var next = Math.max(0, Math.min(cardCount - 1, current + dir));
+        scrollToCard(next);
+      };
+
+      carousel.addEventListener('scroll', updateDots, { passive: true });
+
+      var isDown = false, startX, scrollStart;
+      carousel.addEventListener('mousedown', function (e) { isDown = true; startX = e.pageX; scrollStart = carousel.scrollLeft; });
+      carousel.addEventListener('mouseleave', function () { isDown = false; });
+      carousel.addEventListener('mouseup', function () { isDown = false; });
+      carousel.addEventListener('mousemove', function (e) {
+        if (!isDown) return;
+        e.preventDefault();
+        carousel.scrollLeft = scrollStart - (e.pageX - startX);
+      });
+    });
+  </script>
+
+<style>
+.hero-price{margin:6px 0 4px;font-size:clamp(20px,3vw,26px);font-weight:700;text-align:center;color:#12264A}
+.hero-price .old{text-decoration:line-through;text-decoration-color:#E5252A;text-decoration-thickness:2px;opacity:.7;margin-right:6px}
+.hero-price strong{color:#12264A;font-size:1.5em;font-weight:800;background:linear-gradient(transparent 58%,rgba(253,188,2,.55) 58%)}
+.sticky-bar{position:fixed;left:0;right:0;bottom:0;z-index:130;background:#12264A;color:#fff;display:flex;align-items:center;justify-content:center;gap:16px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));transform:translateY(110%);transition:transform .3s ease}
+.sticky-bar.show{transform:translateY(0)}
+.sticky-bar span{font-weight:700;font-size:14px;line-height:1.25}
+.sticky-bar a{background:#FDBC02;color:#12264A;font-weight:800;font-size:14px;text-decoration:none;padding:12px 20px;border-radius:8px;white-space:nowrap}
+body{padding-bottom:70px}
+</style>
+<div class="sticky-bar" id="stickyBar"><span>Oferta Especial: <s style="opacity:.7">R$ 197</s> R$ 47</span><a href="https://chk.eduzz.com/fd2wg5cg">Quero começar</a></div>
+<script>
+(function(){var b=document.getElementById('stickyBar');function u(){b.classList.toggle('show',window.scrollY>300)}window.addEventListener('scroll',u,{passive:true});u();
+document.querySelectorAll('a[href="https://chk.eduzz.com/fd2wg5cg"]').forEach(function(a){a.addEventListener('click',function(){if(window.fbq)fbq('track','InitiateCheckout')})});})();
+</script>
+</body>
+</html>
